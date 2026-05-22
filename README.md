@@ -102,40 +102,6 @@
 
 ---
 
-## 🧩 The Philosophy
-
-<div align="center">
-
-| # | Principle |
-|:-:|:----------|
-| `01` | **Understand the problem** before touching the keyboard |
-| `02` | **Break complexity** into small, elegant pieces |
-| `03` | **Optimize only** when slowness becomes the real enemy |
-| `04` | **Code is poetry** — written for humans, executed by machines |
-| `05` | **Ship it.** Then make it better |
-
-<br/>
-
-> *"Any fool can write code that a computer can understand.*
-> *Good programmers write code that humans can understand."*
->
-> — **Martin Fowler**
-
-</div>
-
----
-
-## 🌱 Currently Exploring
-
-```
-📦  Microservices & Event-Driven Architecture
-🤖  LLM Integration & AI-Powered APIs
-🔐  Security-First Backend Design
-⚡  Edge Computing & Low-Latency Systems
-```
-
----
-
 ## 🌐 Find Me
 
 <div align="center">
