@@ -95,7 +95,7 @@ def build(theme, inter, mono):
     # Name and role, left column.
     parts.append(f'<path fill="{c["ink"]}" d="{inter.path("Yonni Tinogny", 2, 200, 84, tracking=-0.02)}"/>')
     parts.append(f'<rect x="6" y="236" width="56" height="2" fill="{c["accent"]}"/>')
-    parts.append(f'<path fill="{c["muted"]}" d="{mono.path("Full-stack / AI, data & machine learning", 6, 288, 20)}"/>')
+    parts.append(f'<path fill="{c["muted"]}" d="{mono.path("Full-stack developer / machine learning", 6, 288, 20)}"/>')
 
     # Graticule: a line every 0.05 degree, a stronger one every 0.25.
     lines = []
@@ -151,7 +151,7 @@ def build(theme, inter, mono):
         "@media (prefers-reduced-motion:reduce){.ring{animation:none;opacity:0}}"
         "</style>"
     )
-    title = "<title>Yonni Tinogny, full-stack, AI, data and machine learning, Antsiranana, Madagascar</title>"
+    title = "<title>Yonni Tinogny, full-stack developer and machine learning, Antsiranana, Madagascar</title>"
     body = "".join(parts)
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '

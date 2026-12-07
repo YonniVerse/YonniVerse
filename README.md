@@ -5,11 +5,9 @@
 
 <br>
 
-I build web applications end to end, mostly with TypeScript, React and Laravel. Most of my time goes to the backend: APIs, data models and the servers they run on.
+I build web applications end to end with TypeScript, React and Laravel. Most of my time goes to the backend: APIs, data models and the servers they run on.
 
-I also work on AI, data and machine learning, in Python.
-
-I'm in the first year of a Master's in Information and Communication Science and Technology at the École Supérieure Polytechnique d'Antsiranana, in the north of Madagascar.
+I'm in the first year of a Master's in Information and Communication Science and Technology at the École Supérieure Polytechnique d'Antsiranana, in the north of Madagascar. My work there is in machine learning: detecting water stress in bean plants from RGB images, for a cable-suspended farm robot built with ENIM Metz.
 
 I work on Linux (Debian, Arch, Kali) and write code in [Zed](https://github.com/YonniVerse/zed-settings).
 
