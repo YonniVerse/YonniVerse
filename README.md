@@ -1,11 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Yonni Tinogny, full-stack developer, Antsiranana, Madagascar" src="assets/header-light.svg" width="100%">
+  <img alt="Yonni Tinogny, software engineering, full-stack, AI, data and machine learning, Antsiranana, Madagascar" src="assets/header-light.svg" width="100%">
 </picture>
 
 <br>
 
-I build web applications end to end, and most of my time goes to the backend: APIs, data models and the servers they run on.
+I build web applications end to end, mostly with TypeScript, React and Laravel. Most of my time goes to the backend: APIs, data models and the servers they run on.
+
+I also work on AI, data and machine learning, in Python.
 
 I'm in the first year of a Master's in Information and Communication Science and Technology at the École Supérieure Polytechnique d'Antsiranana, in the north of Madagascar.
 
