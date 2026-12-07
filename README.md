@@ -29,8 +29,12 @@ I work on Linux (Debian, Arch, Kali) and write code in [Zed](https://github.com/
     <td>Node.js, Laravel, FastAPI, Socket.IO</td>
   </tr>
   <tr>
-    <td><sub>DATA</sub></td>
+    <td><sub>DATABASES</sub></td>
     <td>PostgreSQL, MySQL, MariaDB, MongoDB, SQLite</td>
+  </tr>
+  <tr>
+    <td><sub>ML / DATA</sub></td>
+    <td>scikit-learn, NumPy, pandas, SciPy, OpenCV, Matplotlib</td>
   </tr>
   <tr>
     <td><sub>INFRA</sub></td>
